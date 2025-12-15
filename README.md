@@ -1,0 +1,1 @@
+# Raspberry-PI-5-IoT-chatbot-for-ITQ-GmbH
